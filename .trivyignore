@@ -1,0 +1,4 @@
+# Private ASG instances require outbound HTTPS 443 via NAT to reach SSM, Secrets Manager, and CloudWatch APIs.
+AVD-AWS-0104
+# Edge ALB faces CloudFront directly (internal = false) while restricted strictly to CloudFront managed prefix list.
+AVD-AWS-0053
